@@ -4,3 +4,7 @@
 ### Emily Joanne Castillo Martínez
 ### Bernardo Torres Arvizu 
 ### Luis Antonio Bolaina Domínguez 
+Encargado de brindar la página web y los servicios de API, esto para poder brindar una experiencia única e interactiva, utilizando herramientas como React, Javascript, entre otras.
+
+<img src="https://github.com/user-attachments/assets/c88fc1cf-226d-44a4-9306-9f783a5e6955" alt="CV_Antonio" width="650px" height="800px">
+
