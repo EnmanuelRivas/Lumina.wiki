@@ -2,6 +2,8 @@
 ### Enmanuel Rivas Barinas (líder de proyecto)
 `Encargado de contribuir tanto al back-end de la página web como al buen funcionamiento del equipo, estableciendo comunicaciones eficientes entre integrantes y apoyar en la realización del videojuego.`
 
+<img src="https://github.com/user-attachments/assets/75b1ddea-6d35-4b37-8058-d4b594ed9fe3" alt="CV_Enmanuel" width="650px" height="800px">
+
 ### Ángela Rodríguez Garza (co-líder de proyecto)
 `Encargada de contribuir al front-end de la página web, buscando que sea una página intuitiva para el usuario, además contribuir al desarrollo de la base de datos que se utilizara.`
 <img src="https://github.com/user-attachments/assets/c92404df-af3e-4353-aa78-822e92830784" alt="CV_Angela" width="650px" height="800px">
