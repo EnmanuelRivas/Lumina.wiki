@@ -3,6 +3,8 @@
 ### Ángela Rodríguez Garza (co-líder de proyecto)
 ### Emily Joanne Castillo Martínez
 ### Bernardo Torres Arvizu 
+<img src="https://github.com/user-attachments/assets/73e3b655-927a-4d9e-9a66-7e30ad79638a" alt="CV_Berny" width="650px" height="800px">
+
 Encargado de proveer al equipo con funciones gamificadas incluidas en la pagina web, haciendo uso de unity
 ### Luis Antonio Bolaina Domínguez 
 Encargado de brindar la página web y los servicios de API, esto para poder brindar una experiencia única e interactiva, utilizando herramientas como React, Javascript, entre otras.
