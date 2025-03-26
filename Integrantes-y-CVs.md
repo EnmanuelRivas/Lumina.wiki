@@ -9,7 +9,7 @@
 ### Emily Joanne Castillo Martínez
 
 ### Bernardo Torres Arvizu 
-`Encargado de proveer al equipo con funciones gamificadas incluidas en la pagina web, haciendo uso de unity`
+`Encargado de proveer al equipo con gamificacion incluida en la pagina web, haciendo que la pagina web sea divertida y que atraiga a la mayor cantidad de personas, haciendo uso de unity`
 
 <img src="https://github.com/user-attachments/assets/73e3b655-927a-4d9e-9a66-7e30ad79638a" alt="CV_Berny" width="650px" height="800px">
 
