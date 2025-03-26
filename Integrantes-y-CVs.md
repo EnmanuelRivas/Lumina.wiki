@@ -1,13 +1,14 @@
 # Integrantes
 ### Enmanuel Rivas Barinas (líder de proyecto)
 ### Ángela Rodríguez Garza (co-líder de proyecto)
+Encargada de contribuir al front-end de la página web, buscando que sea una página intuitiva para el usuario, además contribuir al desarrollo de la base de datos que se utilizara.
 ### Emily Joanne Castillo Martínez
 ### Bernardo Torres Arvizu 
 <img src="https://github.com/user-attachments/assets/73e3b655-927a-4d9e-9a66-7e30ad79638a" alt="CV_Berny" width="650px" height="800px">
 
 Encargado de proveer al equipo con funciones gamificadas incluidas en la pagina web, haciendo uso de unity
 ### Luis Antonio Bolaina Domínguez 
-Encargado de brindar la página web y los servicios de API, esto para poder brindar una experiencia única e interactiva, utilizando herramientas como React, Javascript, entre otras.
+Encargado del desarrollo del back-end de la página web y los servicios de API, esto para poder brindar una experiencia única e interactiva, utilizando herramientas como React, Javascript, entre otras.
 
 <img src="https://github.com/user-attachments/assets/c88fc1cf-226d-44a4-9306-9f783a5e6955" alt="CV_Antonio" width="650px" height="800px">
 
