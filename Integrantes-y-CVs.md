@@ -9,6 +9,7 @@
 <img src="https://github.com/user-attachments/assets/c92404df-af3e-4353-aa78-822e92830784" alt="CV_Angela" width="650px" height="800px">
 
 ### Emily Joanne Castillo Martínez
+`Encargada de contribuir con el desarrollo de la base de datos para asegurar la conectividad y traslado correcto de la información recogida a través del tiempo.`
 
 <img src="https://github.com/user-attachments/assets/824591ac-c9ec-45aa-a543-53fba3cad162" alt="CV_Emily" width="650px" height="800px">
 
