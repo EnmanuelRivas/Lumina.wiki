@@ -10,6 +10,9 @@
 
 ### Emily Joanne Castillo Martínez
 
+<img src="https://github.com/user-attachments/assets/824591ac-c9ec-45aa-a543-53fba3cad162" alt="CV_Emily" width="650px" height="800px">
+
+
 ### Bernardo Torres Arvizu 
 `Encargado de proveer al equipo con gamificacion incluida en la pagina web, haciendo que la pagina web sea divertida y que atraiga a la mayor cantidad de personas, haciendo uso de unity`
 
