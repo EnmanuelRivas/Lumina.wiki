@@ -11,5 +11,6 @@ Ser líderes en consultoría ambiental a través de soluciones tecnológicas de 
 * Innovación
 * Ética profesional
 * Colaboración
-
+## Equipo
+[¡Nosotros somos Lumina!](https://github.com/EnmanuelRivas/Lumina/wiki/Integrantes-y-CVs)
 
