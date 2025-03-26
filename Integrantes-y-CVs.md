@@ -3,6 +3,7 @@
 ### Ángela Rodríguez Garza (co-líder de proyecto)
 ### Emily Joanne Castillo Martínez
 ### Bernardo Torres Arvizu 
+Encargado de proveer al equipo con funciones gamificadas incluidas en la pagina web, haciendo uso de unity
 ### Luis Antonio Bolaina Domínguez 
 Encargado de brindar la página web y los servicios de API, esto para poder brindar una experiencia única e interactiva, utilizando herramientas como React, Javascript, entre otras.
 
